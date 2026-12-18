@@ -4,6 +4,7 @@
   justify-content: space-between;
   align-items: center;
   gap: var(--space-4);
+  padding: var(--space-4);
 }
 
 .site-title {
@@ -73,7 +74,7 @@
 /* Center the content and leave space at narrow widths */
 .section-inner {
   box-sizing: border-box;
-  max-inline-size: 65rem;
+  max-inline-size: 65ch;
   margin-inline: auto;
   padding-inline: 1rem;
 }
@@ -113,8 +114,8 @@ General Page Layout
     margin-inline: auto;
 }
 
-.main-h1{
-    padding: var(--content-padding);
-    max-width: var(--content-width);
+.intro{
+    max-inline-size: 65ch;
     margin-inline: auto;
+    padding: var(--space-4);
 }
