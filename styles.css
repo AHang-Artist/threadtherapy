@@ -1,0 +1,81 @@
+/* Header and site title */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.site-title {
+  flex-shrink: 0;
+  font-family: var(--headings-family);
+  font-weight: var(--headings-weight);
+}
+
+.site-title a {
+  color: var(--primary-text);
+}
+
+/* Main navigation */
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(4 * var(--space-unit));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav a {
+  color: var(--nav-text);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--nav-current);
+  text-decoration: underline;
+  text-decoration-thickness: 0.18em;
+}
+
+.site-nav a:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 4px;
+}
+/* Shared section and card styles */
+.page-section {
+  padding-block: 2rem;
+}
+
+.card {
+  padding: 1rem;
+  border: 1px solid #b4bcc8;
+  border-radius: 0.5rem;
+  background-color: #fff;
+  color: #20242a;
+}
+
+/* Variations you can reuse */
+.page-section.alternate {
+  background-color: #edf2f8;
+  color: #20242a;
+}
+
+.card.highlighted {
+  border-color: #285aa0;
+  background-color: #e8f0ff;
+}
+
+/* Center the content and leave space at narrow widths */
+.section-inner {
+  box-sizing: border-box;
+  max-inline-size: 65rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+/* Layout specific to the topics section */
+.topics .topic-list {
+  display: grid;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
