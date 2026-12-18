@@ -129,6 +129,7 @@
   --space-32: calc(var(--space-unit) * 32);
   --page-width: 1200px;
   --grid-gap: var(--space-4);
+  --content-width: 700px;
   --content-padding: clamp(0.75rem, calc(0.42857rem + 1.60714vw), 1.5rem);
   --section-spacing: clamp(1.5rem, calc(1.17857rem + 1.60714vw), 2.25rem);
 }

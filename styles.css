@@ -13,7 +13,11 @@
 }
 
 .site-title a {
-  color: var(--primary-text);
+  color: var(--brand-current);
+}
+
+.site-title a:hover {
+  color: var(--secondary-900);
 }
 
 /* Main navigation */
@@ -47,11 +51,13 @@
 
 .card {
   padding: 1rem;
-  border: 1px solid #b4bcc8;
+  border: 1px solid var(--card-border);
   border-radius: 0.5rem;
-  background-color: #fff;
-  color: #20242a;
+  background-color: var(--card-background);
+  color: var(--card-text);
 }
+
+
 
 /* Variations you can reuse */
 .page-section.alternate {
@@ -60,8 +66,8 @@
 }
 
 .card.highlighted {
-  border-color: #285aa0;
-  background-color: #e8f0ff;
+  border-color: var(--card-border);
+  background-color: var(--secondary-100);
 }
 
 /* Center the content and leave space at narrow widths */
@@ -78,4 +84,37 @@
   gap: 1rem;
   padding: 0;
   list-style: none;
+}
+
+/* --------------------------------------
+Footer
+-------------------------------------- */
+.site-footer{
+    background-color: var(--alternate-background);
+}
+
+.about-footer a{
+    color: var(--alternate-action);
+
+}
+
+.about-footer a:hover{
+    color: var(--alternate-action-hover);
+    
+}
+
+/* --------------------------------------
+General Page Layout
+-------------------------------------- */
+
+.inner-content{
+    padding: var(--content-padding);
+    max-width: var(--content-width);
+    margin-inline: auto;
+}
+
+.main-h1{
+    padding: var(--content-padding);
+    max-width: var(--content-width);
+    margin-inline: auto;
 }
