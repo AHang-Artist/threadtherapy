@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Basic responsive page starter with semantic HTML, modern CSS, and accessibility-friendly patterns.">
+    <meta name="description"
+        content="Basic responsive page starter with semantic HTML, modern CSS, and accessibility-friendly patterns.">
     <title>Thread Therapy</title>
     <link rel="stylesheet" href="tokens.css">
     <link rel="stylesheet" href="styles.css">
@@ -11,28 +12,48 @@
 
 <body>
     <header class="site-header">
-
+        <div class="site-title"><a href="index.html">Thread Therapy</a></div>
+        <nav class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main id="main" tabindex="-1">
-            <h1>Thread Therapy</h1>
-            <p>Welcome to Thread Therapy, a place where you can find comfort and inspiration through the art of sewing and crafting. Explore our resources, tutorials, and community to enhance your creative journey.</p>
-</main>
+        <h1>Thread Therapy</h1>
+        <p>Welcome to Thread Therapy, a place where you can find comfort and inspiration through the art of sewing and
+            crafting. Explore our resources, tutorials, and community to enhance your creative journey.</p>
+        <section class="page-section topics alternate">
+            <div class="section-inner">
+                <h2>Explore the Site</h2>
+                <ul class="topic-list" role="list">
+                    <li class="card highlighted"><a href="about.html">About Me</a></li>
+                    <li class="card"><a href="history.html">The History of Embroidery</a></li>
+                    <li class="card"><a href="gallery.html">My Art Gallery</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
     <footer class="site-footer">
         <div class="inner-content">
             <p>Thread Therapy is created by Ashley Hang &copy; 2026 unless othwise noted for content</p>
             <p class="about"><a href="about.html">About this site</a></p>
         </div>
     </footer>
-    <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
-        <script>
-            if (!window.jQuery) {
-                const fallback = document.createElement('script');
-                fallback.src = 'js/vendor/jquery-4.1.0.min.js';
-                fallback.defer = true;
-                document.head.appendChild(fallback);
-            }
-        </script>
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"
+        integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+    <script>
+        if (!window.jQuery) {
+            const fallback = document.createElement('script');
+            fallback.src = 'js/vendor/jquery-4.1.0.min.js';
+            fallback.defer = true;
+            document.head.appendChild(fallback);
+        }
+    </script>
     <script src="js/main.js" defer></script>
 </body>
 
