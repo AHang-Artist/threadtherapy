@@ -46,6 +46,35 @@ video {
 
 
 /* Skip navigation */
+img,
+picture,
+video,
+canvas,
+svg,
+iframe,
+embed,
+object {
+  max-inline-size: 100%;
+}
+
+img,
+picture,
+video,
+canvas {
+  height: auto;
+}
+
+iframe,
+embed,
+object {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+figure {
+  min-width: 0;
+}
+
 .skip-link {
   position: absolute;
   top: var(--space-4);
@@ -287,7 +316,6 @@ General Page Layout
 
 .home-intro-image {
   aspect-ratio: 4 / 3;
-  min-height: 14rem;
   background: var(--secondary-100);
 }
 
@@ -337,7 +365,6 @@ General Page Layout
   display: grid;
   place-items: center;
   aspect-ratio: 16 / 9;
-  min-height: 12rem;
   background: var(--secondary-100);
 }
 
@@ -455,7 +482,6 @@ General Page Layout
 
 .history-feature figure,
 .history-tapestry figure {
-  min-height: 14rem;
   aspect-ratio: 4 / 3;
   background: var(--secondary-200);
 }
@@ -490,7 +516,6 @@ General Page Layout
   display: grid;
   place-items: center;
   aspect-ratio: 16 / 10;
-  min-height: 12rem;
   background: var(--secondary-200);
 }
 
@@ -621,7 +646,7 @@ General Page Layout
 
 .gallery-feature-first figure,
 .gallery-feature-second figure {
-  min-height: 16rem;
+  aspect-ratio: 1 / 1;
 }
 
 .gallery-process {
@@ -633,7 +658,6 @@ General Page Layout
   display: grid;
   place-items: center;
   aspect-ratio: 16 / 9;
-  min-height: 12rem;
   margin-block-end: var(--space-8);
   background: var(--secondary-200);
 }
@@ -729,7 +753,6 @@ General Page Layout
 
 .about-profile {
   aspect-ratio: 4 / 3;
-  min-height: 14rem;
   background: var(--secondary-100);
 }
 
