@@ -16,8 +16,9 @@ Replace both placeholder titles and filenames. Use a unique filename for each pa
 ### Home
 
 -website introduction
--gallery preview with three images
--history preview with one image
+- exlore the site section with: history preview card with nav link
+gallery preview card with nav link
+about me preview card with nav link
 -wide border embroidery image
 -short text section about modern embroidery art
 -Getting Started video
