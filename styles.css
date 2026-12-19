@@ -110,24 +110,24 @@ figure {
 }
 
 .site-title a {
-  color: var(--brand-current);
+  color: var(--brand-500);
   text-decoration: none;
 }
 
 .site-title a:hover {
   color: var(--secondary-900);
   text-decoration: underline;
-  text-decoration-thickness: 0.18em;
+  text-decoration-thickness: var(--border-width);
 }
 
 .menu-toggle {
   display: inline-flex;
   flex-direction: column;
   justify-content: center;
-  gap: 5px;
+  gap: 3px;
   width: 44px;
   height: 44px;
-  padding: 10px;
+  padding: 8px;
   border: var(--border-width) var(--border-style) var(--border-color);
   border-radius: var(--radius-small);
   background: var(--button-background);
@@ -146,7 +146,7 @@ figure {
 .site-nav {
   display: none;
   flex-basis: 100%;
-  padding: var(--space-4) 0 0;
+  padding: var(--space-2) 0 0;
 }
 
 .site-nav.is-open {
@@ -171,13 +171,13 @@ figure {
 
 .site-nav a:hover {
   text-decoration: underline;
-  text-decoration-thickness: 0.18em;
+  text-decoration-thickness: var(--border-width);
 }
 
 .site-nav a[aria-current="page"] {
   color: var(--nav-current);
   text-decoration: underline;
-  text-decoration-thickness: 0.18em;
+  text-decoration-thickness: var(--border-width);
 }
 
 .site-nav a:focus-visible {
@@ -206,18 +206,18 @@ figure {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: flex-end;
-    gap: calc(4 * var(--space-unit));
+    gap: var(--space-2);
   }
 }
 /* Shared section and card styles */
 .page-section {
-  padding-block: 2rem;
+  padding-block: var(--section-spacing);
 }
 
 .card {
-  padding: 1rem;
-  border: 1px solid var(--card-border);
-  border-radius: 0.5rem;
+  padding: var(--content-padding);
+  border: .5px solid var(--card-border);
+  border-radius: var(--radius-large);
   background-color: var(--card-background);
   color: var(--card-text);
 }
@@ -226,8 +226,8 @@ figure {
 
 /* Variations you can reuse */
 .page-section.alternate {
-  background-color: #edf2f8;
-  color: #20242a;
+  background-color: var(--alternate-background);
+  color: var(--alternate-text);
 }
 
 .card.highlighted {
@@ -240,13 +240,13 @@ figure {
   box-sizing: border-box;
   max-inline-size: 65ch;
   margin-inline: auto;
-  padding-inline: 1rem;
+  padding-inline: var(--content-padding);
 }
 
 /* Layout specific to the topics section */
 .topics .topic-list {
   display: grid;
-  gap: 1rem;
+  gap: var(--space-2);
   padding: 0;
   list-style: none;
 }
@@ -310,13 +310,13 @@ General Page Layout
 
 .home-intro {
   display: grid;
-  gap: var(--space-8);
+  gap: var(--space-6);
   align-items: center;
 }
 
 .home-intro-image {
   aspect-ratio: 4 / 3;
-  background: var(--secondary-100);
+  background: var(--primary-background);
 }
 
 .home-explore .section-inner {
@@ -340,7 +340,7 @@ General Page Layout
 }
 
 .home-explore .card img {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4/5;
   height: auto;
   border-radius: var(--radius-small);
 }
@@ -353,11 +353,11 @@ General Page Layout
 .home-modern {
   display: grid;
   gap: var(--space-8);
-  background: var(--neutral-100);
+  background: var(--primary-background);
 }
 
 .home-process {
-  background: var(--neutral-100);
+  background: var(--alternate-background);
 }
 
 .home-video-frame {
@@ -477,17 +477,17 @@ General Page Layout
 .history-tapestry {
   display: grid;
   gap: var(--space-8);
-  background: var(--neutral-100);
+  background: var(--primary-background);
 }
 
 .history-feature figure,
 .history-tapestry figure {
   aspect-ratio: 4 / 3;
-  background: var(--secondary-200);
+  background: var(--alternate-background);
 }
 
 .history-culture {
-  background: var(--neutral-100);
+  background: var(--primary-background);
 }
 
 .history-image-grid {
@@ -498,7 +498,7 @@ General Page Layout
 
 .history-image-grid figure {
   aspect-ratio: 1 / 1;
-  background: var(--secondary-100);
+  background: var(--alternate-background);
 }
 
 .history-tapestry {
@@ -508,7 +508,7 @@ General Page Layout
 .history-learning {
   display: grid;
   gap: var(--space-8);
-  background: var(--neutral-100);
+  background: var(--primary-background);
 }
 
 .history-video-frame {
@@ -613,13 +613,13 @@ General Page Layout
 .gallery-hero {
   height: clamp(18rem, 55vw, 36rem);
   margin-inline: var(--content-padding);
-  background: var(--neutral-100);
+  background: var(--primary-background);
 }
 
 .gallery-flowers {
   display: grid;
   gap: var(--space-8);
-  background: var(--neutral-100);
+  background: var(--alternate-background);
 }
 
 .gallery-series {
@@ -627,17 +627,29 @@ General Page Layout
   gap: var(--space-8);
 }
 
-.gallery-series figure,
+.gallery-card {
+  min-width: 0;
+  padding: 0;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .gallery-feature figure {
   aspect-ratio: 1 / 1;
-  background: var(--secondary-100);
+  background: var(--primary-background);
 }
 
 .gallery-feature {
   display: grid;
   gap: var(--space-8);
   align-items: center;
-  background: var(--neutral-100);
+  background: var(--alternate-background);
 }
 
 .gallery-feature-copy {
@@ -650,7 +662,7 @@ General Page Layout
 }
 
 .gallery-process {
-  background: var(--neutral-100);
+  background: var(--primary-background);
 }
 
 .gallery-video-frame {
@@ -753,7 +765,7 @@ General Page Layout
 
 .about-profile {
   aspect-ratio: 4 / 3;
-  background: var(--secondary-100);
+  background: var(--primary-background);
 }
 
 .about-label {
@@ -765,14 +777,14 @@ General Page Layout
 .about-explore {
   width: 100%;
   border-radius: 999px;
-  color: var(--action);
-  background: var(--primary-background);
-  border-color: var(--action);
+  color: var(--button-text);
+  background: var(--action);
+  border-color: var(--card-border);
   text-transform: none;
 }
 
 .about-art {
-  background: var(--neutral-100);
+  background: var(--alternate-background);
 }
 
 .about-art-heading {
@@ -788,7 +800,9 @@ General Page Layout
 
 .about-art-grid figure {
   aspect-ratio: 1 / 1;
-  background: var(--secondary-100);
+  background: var(--card-background);
+  border-radius: var(--radius-large);
+  padding: var(--content-padding);
 }
 
 .about-inspiration {
