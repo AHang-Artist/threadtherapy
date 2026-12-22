@@ -33,3 +33,27 @@ if (menuToggle && mainNavigation) {
     }
   });
 }
+
+const buttons = document.querySelectorAll(".filterable .filters button");
+const cards = document.querySelectorAll(".filterable .card");
+
+buttons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const selectedCategory = button.dataset.category;
+
+    buttons.forEach((filterButton) => {
+      filterButton.setAttribute("aria-pressed", String(filterButton === button));
+    });
+
+    cards.forEach((card) => {
+      const cardCategory = card.dataset.category;
+      const showCard = selectedCategory === "all" || selectedCategory === cardCategory;
+
+      card.style.display = showCard ? "" : "none";
+    });
+  });
+});
+
+
+
+
