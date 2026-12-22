@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Basic responsive page starter with semantic HTML, modern CSS, and accessibility-friendly patterns.">
+    <meta name="description"
+        content="Basic responsive page starter with semantic HTML, modern CSS, and accessibility-friendly patterns.">
     <title>Thread Therapy</title>
     <link rel="stylesheet" href="tokens.css">
     <link rel="stylesheet" href="styles.css">
@@ -12,34 +13,34 @@
 <body>
     <a class="skip-link" href="#main">Skip to main content</a>
     <header class="site-header">
-  <div class="site-title"><a href="index.html">About Me|Thread Therapy</a></div>
-  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation"
-      aria-label="Open main navigation">
-    <span class="menu-toggle-line" aria-hidden="true"></span>
-    <span class="menu-toggle-line" aria-hidden="true"></span>
-    <span class="menu-toggle-line" aria-hidden="true"></span>
-  </button>
-  <nav class="site-nav" id="main-navigation" aria-label="Main">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html" aria-current="page">About</a></li>
-      <li><a href="history.html">History</a></li>
-      <li><a href="gallery.html">Gallery</a></li>
-    </ul>
-  </nav>
-</header>
+        <div class="site-title"><a href="index.html">About Me|Thread Therapy</a></div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation"
+            aria-label="Open main navigation">
+            <span class="menu-toggle-line" aria-hidden="true"></span>
+            <span class="menu-toggle-line" aria-hidden="true"></span>
+            <span class="menu-toggle-line" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="main-navigation" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" aria-current="page">About</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <main id="main" tabindex="-1" class="about-page">
+    <main id="main" tabindex="-1" class="about-page filterable">
         <section class="about-intro">
             <figure class="about-profile">
-                <img src="embroidery imgs/live_life_colorfully_portrait.jpg"
-                    alt="Picture of Ashley Hang">
+                <img src="embroidery imgs/live_life_colorfully_portrait.jpg" alt="Picture of Ashley Hang">
             </figure>
             <div class="about-intro-copy">
                 <!-- <p class="about-label">About the Artist</p> -->
                 <h1>About Me</h1>
                 <p>Thread Therapy is a place to share my artwork and explore the history of embroidery.</p>
-                <p>I made this site to document a creative practice and inspire others to learn about hand embroidery.</p>
+                <p>I made this site to document a creative practice and inspire others to learn about hand embroidery.
+                </p>
                 <a class="button about-explore" href="gallery.html">
                     <span aria-hidden="true">&#10003;</span>
                     Explore the Gallery
@@ -53,15 +54,24 @@
                 <p>A selection of embroidery work and creative experiments.</p>
             </div>
             <div class="about-art-grid">
-                <figure><img src="embroidery imgs/20230109_115723.jpg" alt="Geometric embroidered artwork"></figure>
-                <figure><img src="embroidery imgs/20221031_115316.jpg" alt="Floral embroidered artwork"></figure>
-                <figure><img src="embroidery imgs/other-art/cosmic_tree_painting.jpg" alt="Cosmic Tree Painting"></figure>
-                <figure><img src="embroidery imgs/20221003_120540.jpg" alt="Experimental embroidered artwork"></figure>
-                <figure><img src="embroidery imgs/other-art/fall_trees_painting.jpg" alt="Fall Trees Painting"></figure>
-                <figure><img src="embroidery imgs/other-art/haunted_house.jpg" alt="Haunted House Painting"></figure>
-                <figure><img src="embroidery imgs/other-art/lavender_fields_painting_space.jpg" alt="Lavender Fields Painting"></figure>
-                <figure><img src="embroidery imgs/rainbow_sampler.jpg" alt="Rainbow "></figure>
-                <figure><img src="embroidery imgs/fall_embroidery_study.jpg" alt="Fall Embroidery Study"></figure>
+                <h5>Filter options:</h5>
+                <div class="filters" role="group" aria-label="Filter by setting">
+                    <button type="button" data-category="all" aria-pressed="true">All</button>
+                    <button type="button" data-category="embroidery" aria-pressed="false">Embroidery</button>
+                    <button type="button" data-category="paintings" aria-pressed="false">Paintings</button>
+                </div>
+                <!-- <div class="about-art-grid"> -->
+                <article class="card" data-category="embroidery"> <figure><img src="embroidery imgs/20230109_115723.jpg" alt="Geometric embroidered artwork"></figure></article>
+                <article class="card" data-category="embroidery"> <figure><img src="embroidery imgs/20221031_115316.jpg" alt="Floral embroidered artwork"></figure></article>
+                <article class="card" data-category="paintings"><figure><img src="embroidery imgs/other-art/cosmic_tree_painting.jpg" alt="Cosmic Tree Painting">
+                </figure></article>
+                <article class="card" data-category="embroidery"><figure><img src="embroidery imgs/20221003_120540.jpg" alt="Experimental embroidered artwork"></figure></article>
+                <article class="card" data-category="paintings"><figure><img src="embroidery imgs/other-art/fall_trees_painting.jpg" alt="Fall Trees Painting"></figure></article>
+                <article class="card" data-category="paintings"><figure><img src="embroidery imgs/other-art/haunted_house.jpg" alt="Haunted House Painting"></figure></article>
+                <article class="card" data-category="paintings"><figure><img src="embroidery imgs/other-art/lavender_fields_painting_space.jpg"
+                        alt="Lavender Fields Painting"></figure></article>
+                <article class="card" data-category="embroidery"><figure><img src="embroidery imgs/rainbow_sampler.jpg" alt="Rainbow "></figure></article>
+                <article class="card" data-category="embroidery"><figure><img src="embroidery imgs/fall_embroidery_study.jpg" alt="Fall Embroidery Study"></figure></article>
             </div>
         </section>
 
@@ -70,12 +80,20 @@
             <div class="about-inspiration-layout">
                 <figure class="about-inspiration-image">
                     <img src="embroidery imgs/tattoo-baby-doll.jpg"
-                        alt="Tattooed baby doll with embroidered by Sherri Lynn Wood"><figcaption><a href="https://www.sherrilynnwood.com/portfolio/tattoo-baby-dolls/">https://www.sherrilynnwood.com/portfolio/tattoo-baby-dolls</a> Photo by Sherri Lynn Wood</figcaption>
+                        alt="Tattooed baby doll with embroidered by Sherri Lynn Wood">
+                    <figcaption><a
+                            href="https://www.sherrilynnwood.com/portfolio/tattoo-baby-dolls/">https://www.sherrilynnwood.com/portfolio/tattoo-baby-dolls</a>
+                        Photo by Sherri Lynn Wood</figcaption>
                 </figure>
                 <div class="about-inspiration-copy">
                     <h3>My Inspiration</h3>
-                    <p>My artwork is inspired by the history of embroidery, traditional craft, botanical forms, multimedia art, and the work of contemporary fiber artists.</p>
-                    <p>About 10 years ago I found Hoopla: The Art of Unexpected Embroidery by Leanna Prain at my local library. This book starts with what embroidery has been and then shamelessly showcases what it can be with interviews and examples like the one picture above from Sherri Lynn Wood's Tattoo Baby Dolls collection. This was the spark that ignited my desire to explore the endless possibilities of this ancient art form.</p>
+                    <p>My artwork is inspired by the history of embroidery, traditional craft, botanical forms,
+                        multimedia art, and the work of contemporary fiber artists.</p>
+                    <p>About 10 years ago I found Hoopla: The Art of Unexpected Embroidery by Leanna Prain at my local
+                        library. This book starts with what embroidery has been and then shamelessly showcases what it
+                        can be with interviews and examples like the one picture above from Sherri Lynn Wood's Tattoo
+                        Baby Dolls collection. This was the spark that ignited my desire to explore the endless
+                        possibilities of this ancient art form.</p>
                 </div>
             </div>
         </section>
@@ -86,15 +104,16 @@
             <p class="about"><a href="about.html">About this site</a></p>
         </div>
     </footer>
-    <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
-        <script>
-            if (!window.jQuery) {
-                const fallback = document.createElement('script');
-                fallback.src = 'js/vendor/jquery-4.1.0.min.js';
-                fallback.defer = true;
-                document.head.appendChild(fallback);
-            }
-        </script>
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"
+        integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+    <script>
+        if (!window.jQuery) {
+            const fallback = document.createElement('script');
+            fallback.src = 'js/vendor/jquery-4.1.0.min.js';
+            fallback.defer = true;
+            document.head.appendChild(fallback);
+        }
+    </script>
     <script src="js/main.js" defer></script>
 </body>
 
