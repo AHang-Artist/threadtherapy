@@ -284,6 +284,14 @@ General Page Layout
     padding: var(--space-4);
 }
 
+figcaption{
+  font-size: var(--text-size-xs);
+  line-height: var(--line-height-base);
+  padding-inline: var(--content-padding);
+  padding-block: var(--space-2);
+}
+    
+
 .videoWrapper{
   position: relative;
   width: 100%;
@@ -454,6 +462,7 @@ General Page Layout
   width: 100%;
   height: 100%;
   object-fit: cover;
+  m
 }
 
 .history-banner {
@@ -467,6 +476,7 @@ General Page Layout
 .history-learning,
 .history-culture {
   padding: var(--section-spacing) var(--content-padding);
+  margin-block-start: var(--space-12);
 }
 
 .history-intro-copy,
@@ -848,14 +858,20 @@ General Page Layout
 .about-art-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-8);
+  gap: var(--space-4);
+  margin-block-start: var(--space-4);
 }
 
 .about-art-grid figure {
   aspect-ratio: 1 / 1;
   background: var(--card-background);
   border-radius: var(--radius-large);
-  padding: var(--content-padding);
+  image-radius: var(--radius-small);
+}
+.about-art-grid .card img {
+  aspect-ratio: 4/5;
+  height: auto;
+  border-radius: var(--radius-small);
 }
 
 .about-inspiration {
