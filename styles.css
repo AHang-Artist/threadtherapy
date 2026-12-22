@@ -462,7 +462,6 @@ figcaption{
   width: 100%;
   height: 100%;
   object-fit: cover;
-  m
 }
 
 .history-banner {
@@ -648,7 +647,7 @@ figcaption{
 }
 
 .gallery-hero {
-  height: clamp(18rem, 55vw, 36rem);
+  aspect-ratio: 7/5;
   margin-inline: var(--content-padding);
   background: var(--primary-background);
 }
@@ -866,7 +865,6 @@ figcaption{
   aspect-ratio: 1 / 1;
   background: var(--card-background);
   border-radius: var(--radius-large);
-  image-radius: var(--radius-small);
 }
 .about-art-grid .card img {
   aspect-ratio: 4/5;
